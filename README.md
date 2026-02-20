@@ -1,7 +1,3 @@
-Here is a comprehensive `README.md` file tailored for your project. It covers the purpose of the code, the dependencies, how to set up the data, and how to run the model.
-
-***
-
 # Aircraft Cargo Loading Optimization Model
 
 ## Overview
@@ -100,4 +96,5 @@ Upon successful execution, the script will output:
 *   Project: END395 (Industrial Engineering / Operations Research)
 
 ---
+
 *Note: This code was developed for an academic project and uses specific hardcoded logic for "Front" vs "Aft" sections (split at position 53).*
